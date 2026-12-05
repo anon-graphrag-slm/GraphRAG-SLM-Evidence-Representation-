@@ -1,0 +1,28 @@
+{
+  "written": "2026-11-08, before any run from frozen evidence",
+  "rule": "Each family is tested within ONE domain and Holm-corrected within itself. Every comparison is a minus b on the manifest questions of that domain, exact McNemar with discordant counts, bootstrap 95% CI, and an MDE when not significant. No test is added after results are seen; anything else is labelled exploratory.",
+  "families": {
+    "RQ1_retrieval": {
+      "question": "Does graph evidence beat no evidence and flat evidence?",
+      "pairs": [["graph_rag", "no_retrieval"], ["graph_rag", "flat_fair"],
+                ["graph_rag", "flat_legacy"], ["graph_text", "graph_rag"]]
+    },
+    "RQ2_serialisation": {
+      "question": "With the BFS evidence fixed, is it the facts on the edges or their format that helps, and does the model read the relations?",
+      "pairs": [["sweep_s3_sentences", "sweep_s4_entities"],
+                ["sweep_s1_structured", "sweep_s3_sentences"],
+                ["sweep_s1_structured", "sweep_s2_triples"],
+                ["sweep_s1_structured", "sweep_s5_corrupted"]]
+    },
+    "RQ3_reasoning": {
+      "question": "Does reasoning at inference time help over answering directly from the same evidence?",
+      "pairs": [["graph_cot", "graph_rag"], ["graph_cot_sc", "graph_rag"],
+                ["graph_ircot", "graph_rag"], ["graph_think", "graph_rag"]]
+    },
+    "structural_selection": {
+      "domains": ["biomedical"],
+      "question": "Does BFS selection beat node2vec-based selection?",
+      "pairs": [["graph_rag", "node2vec_rag"], ["graph_rag", "sem_struct_rag"]]
+    }
+  }
+}

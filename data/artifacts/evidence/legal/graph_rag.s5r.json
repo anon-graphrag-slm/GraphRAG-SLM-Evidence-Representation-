@@ -1,0 +1,24 @@
+{
+ "mapping": {
+  "CITED_BY": "OPINION_CLUSTER",
+  "COURT": "DOCKET",
+  "DOCKET": "COURT",
+  "OPINION": "CITED_BY",
+  "OPINION_CLUSTER": "REFERENCE",
+  "REFERENCE": "OPINION"
+ },
+ "report": {
+  "seed": 0,
+  "verb_map": {
+   "CITED_BY": "OPINION_CLUSTER",
+   "COURT": "DOCKET",
+   "DOCKET": "COURT",
+   "OPINION": "CITED_BY",
+   "OPINION_CLUSTER": "REFERENCE",
+   "REFERENCE": "OPINION"
+  },
+  "edges": 4066,
+  "still_true": 0,
+  "share_still_true": 0.0
+ }
+}

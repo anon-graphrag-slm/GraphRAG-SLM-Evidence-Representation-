@@ -1,0 +1,65 @@
+{
+  "domain": "biomedical",
+  "manifest_sha256": "9fe0b05d1a87bc6b4584bb9a12aa28a79735070bc14e6adc43ad9a6bf0fbfd32",
+  "git_commit": "d7741cd079bbec9ca07028f74d76670babdcb7e6",
+  "pythonhashseed": "0",
+  "graph_settings": {
+    "seed_linking": "vector_store.seed_search (exact names, else dense top_k)",
+    "top_k_seeds": 3,
+    "max_seeds": 4,
+    "max_hops": 3,
+    "budget_nodes": 30,
+    "max_edges": 60,
+    "relevance": true,
+    "bridges": true,
+    "counts": true,
+    "summaries": true,
+    "planner": false
+  },
+  "backend": "NetworkXBackend",
+  "files": {
+    "graph_rag": {
+      "path": "biomedical/graph_rag.jsonl",
+      "sha256": "a734fb79e88a74571a5ea71ae1d817b03be7f7073790f4e778fc74b4f4050968",
+      "questions": 270
+    },
+    "vector_rag": {
+      "path": "biomedical/vector_rag.jsonl",
+      "sha256": "224b6ad37b5809ac4fbf625f9228341e8f7a5b8058f595b901ff8764fbddbeb8",
+      "questions": 270
+    },
+    "node2vec_rag": {
+      "path": "biomedical/node2vec_rag.jsonl",
+      "sha256": "8cfd8df1269e0247afbbf5b86f657256e6bebb67897369e0bba5f05dccc912c5",
+      "questions": 270
+    },
+    "semantic_structural_rag": {
+      "path": "biomedical/semantic_structural_rag.jsonl",
+      "sha256": "2596a1c2e67c060f2cc99570a0a591eb95a79876637faef00f48de101e3f1d64",
+      "questions": 270
+    },
+    "graph_text_passages": {
+      "path": "biomedical/graph_text_passages.jsonl",
+      "sha256": "7863b0cd3229a177f173c6cae1afa95a146c080f8c164725d824d8c170a05aa2",
+      "questions": 270
+    },
+    "flat_fair": {
+      "path": "biomedical/flat_fair.jsonl",
+      "sha256": "7fb6c60bd2f958b1792901062c9dbba5a4f2c598b8811ec26a88f087750024fa",
+      "questions": 270
+    }
+  },
+  "flat_fair": {
+    "corpus_sha256": "0a47c2a21f5e00c9689c36e19c54e5c8258b6a05594cd1f72d19415799dc1e26",
+    "chunks": 69662,
+    "budget_tokens": 2441.0,
+    "dense_model": "BAAI/bge-large-en-v1.5",
+    "bm25": {
+      "k1": 0.9,
+      "b": 0.4
+    },
+    "rrf_k": 60,
+    "max_per_relation": 500,
+    "chunk_tokens": 200
+  }
+}

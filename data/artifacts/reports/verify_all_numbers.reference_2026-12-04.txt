@@ -1,0 +1,95 @@
+== Table: AC / EM / F1 / median answer words / median evidence tokens
+biomedical flat_fair              n=270 AC= 50.0 EM= 29.6 F1= 40.4 ansW=2 evTok=2410
+biomedical flat_legacy            n=270 AC=  3.0 EM=  3.0 F1=  4.6 ansW=1 evTok=113
+biomedical graph_cot              n=270 AC= 74.8 EM= 55.2 F1= 70.0 ansW=2 evTok=2311
+biomedical graph_cot_sc           n=270 AC= 75.9 EM= 56.7 F1= 71.4 ansW=2 evTok=2311
+biomedical graph_ircot            n=270 AC= 75.2 EM= 57.8 F1= 70.4 ansW=2 evTok=2311
+biomedical graph_rag              n=270 AC= 71.9 EM= 55.9 F1= 65.0 ansW=2 evTok=2311
+biomedical graph_text             n=270 AC= 65.6 EM= 45.9 F1= 58.3 ansW=2 evTok=2418
+biomedical graph_think            n=270 AC= 80.4 EM= 61.5 F1= 73.9 ansW=2 evTok=2311
+biomedical no_retrieval           n=270 AC=  5.6 EM=  5.6 F1=  7.1 ansW=1 evTok=0
+biomedical node2vec_rag           n=270 AC= 18.9 EM= 16.7 F1= 21.0 ansW=1 evTok=1749
+biomedical sem_struct_rag         n=270 AC= 18.5 EM= 17.4 F1= 20.9 ansW=1 evTok=1722
+biomedical sweep_s2_triples       n=270 AC= 70.7 EM= 55.6 F1= 63.8 ansW=2 evTok=2058
+biomedical sweep_s3_sentences     n=270 AC= 73.0 EM= 55.2 F1= 65.3 ansW=2 evTok=1446
+biomedical sweep_s4_entities      n=270 AC= 58.1 EM= 41.1 F1= 51.9 ansW=2 evTok=862
+biomedical sweep_s4l_related      n=270 AC= 60.0 EM= 43.0 F1= 53.4 ansW=2 evTok=2278
+biomedical sweep_s5_corrupted     n=270 AC= 45.2 EM= 33.3 F1= 40.7 ansW=2 evTok=2303
+biomedical sweep_s5r_relabel      n=270 AC= 57.8 EM= 42.2 F1= 51.4 ansW=2 evTok=2284
+citation   flat_fair              n=150 AC= 15.3 EM= 14.0 F1= 16.1 ansW=1 evTok=1549
+citation   flat_legacy            n=150 AC= 11.3 EM= 10.7 F1= 13.4 ansW=1 evTok=218
+citation   graph_cot              n=150 AC= 46.0 EM= 38.0 F1= 46.6 ansW=3 evTok=1348
+citation   graph_cot_sc           n=150 AC= 50.0 EM= 41.3 F1= 50.1 ansW=3 evTok=1348
+citation   graph_ircot            n=150 AC= 51.3 EM= 42.7 F1= 52.8 ansW=3 evTok=1430
+citation   graph_rag              n=150 AC= 50.0 EM= 40.0 F1= 51.5 ansW=2 evTok=1348
+citation   graph_text             n=150 AC= 48.0 EM= 34.7 F1= 48.1 ansW=2 evTok=1506
+citation   graph_think            n=150 AC= 50.0 EM= 42.0 F1= 49.7 ansW=1 evTok=1348
+citation   no_retrieval           n=150 AC=  8.0 EM=  7.3 F1=  9.9 ansW=1 evTok=0
+citation   sweep_s2_triples       n=150 AC= 50.7 EM= 38.7 F1= 51.1 ansW=2 evTok=1224
+citation   sweep_s3_sentences     n=150 AC= 48.7 EM= 38.0 F1= 48.6 ansW=2 evTok=1142
+citation   sweep_s4_entities      n=150 AC= 42.7 EM= 33.3 F1= 44.1 ansW=2 evTok=617
+citation   sweep_s4l_related      n=150 AC= 50.0 EM= 39.3 F1= 51.3 ansW=2 evTok=1352
+citation   sweep_s5_corrupted     n=150 AC= 26.0 EM= 20.7 F1= 27.8 ansW=2 evTok=1346
+citation   sweep_s5r_relabel      n=150 AC= 48.0 EM= 38.7 F1= 49.7 ansW=2 evTok=1363
+legal      flat_fair              n=180 AC= 31.7 EM= 28.3 F1= 30.1 ansW=1 evTok=1336
+legal      flat_legacy            n=180 AC= 30.0 EM= 27.2 F1= 31.0 ansW=3 evTok=340
+legal      graph_cot              n=180 AC= 33.3 EM= 31.1 F1= 35.1 ansW=7 evTok=1292
+legal      graph_cot_sc           n=180 AC= 33.9 EM= 30.6 F1= 35.9 ansW=5 evTok=1292
+legal      graph_ircot            n=180 AC= 34.4 EM= 32.8 F1= 38.0 ansW=4 evTok=1437
+legal      graph_rag              n=180 AC= 31.1 EM= 30.0 F1= 33.0 ansW=1 evTok=1292
+legal      graph_text             n=180 AC= 37.8 EM= 34.4 F1= 39.8 ansW=3 evTok=1485
+legal      graph_think            n=180 AC= 37.2 EM= 36.7 F1= 35.4 ansW=1 evTok=1292
+legal      no_retrieval           n=180 AC= 10.0 EM=  6.7 F1= 18.1 ansW=1 evTok=0
+legal      sweep_s2_triples       n=180 AC= 32.8 EM= 31.7 F1= 35.1 ansW=1 evTok=1176
+legal      sweep_s3_sentences     n=180 AC= 33.3 EM= 32.8 F1= 33.7 ansW=1 evTok=1076
+legal      sweep_s4_entities      n=180 AC= 34.4 EM= 33.3 F1= 36.3 ansW=1 evTok=806
+legal      sweep_s4l_related      n=180 AC= 31.7 EM= 30.6 F1= 33.6 ansW=1 evTok=1274
+legal      sweep_s5_corrupted     n=180 AC= 30.6 EM= 29.4 F1= 33.5 ansW=1 evTok=1292
+legal      sweep_s5r_relabel      n=180 AC= 31.7 EM= 30.6 F1= 33.5 ansW=1 evTok=1286
+
+== McNemar (A-only, B-only, p) and Holm
+family size 20
+  biomedical:node2vec_rag|graph_rag                  5/148 p=1.2e-37 holm=2.4e-36
+  biomedical:sem_struct_rag|graph_rag                6/150 p=4.1e-37 holm=7.9e-36
+  biomedical:sweep_s5_corrupted|graph_rag            8/ 80 p=4.6e-16 holm=8.3e-15
+  citation:graph_rag|flat_fair                      57/  5 p=3.1e-12 holm=5.2e-11
+  biomedical:graph_rag|flat_fair                    72/ 13 p=4.6e-11 holm=7.4e-10
+  biomedical:sweep_s5r_relabel|graph_rag             5/ 43 p=1.4e-08 holm=2.1e-07
+  biomedical:sweep_s4_entities|graph_rag            11/ 48 p=1.2e-06 holm=1.7e-05
+  biomedical:sweep_s4l_related|graph_rag            10/ 42 p=9.1e-06 holm=0.00012
+  biomedical:graph_think|graph_rag                  30/  7 p=0.00019 holm=0.0023
+  biomedical:graph_text|graph_rag                   10/ 27 p=0.0076 holm=0.084
+  legal:graph_text|graph_rag                        16/  4 p=0.012 holm=0.12
+  biomedical:graph_cot_sc|graph_rag                 21/ 10 p=0.071 holm=0.64
+  biomedical:graph_cot|graph_rag                    19/ 11 p=0.2 holm=1
+  biomedical:sweep_s2_triples|graph_rag              4/  7 p=0.55 holm=1
+  citation:sweep_s5r_relabel|graph_rag               4/  7 p=0.55 holm=1
+  biomedical:sweep_s3_sentences|graph_rag           12/  9 p=0.66 holm=1
+  legal:graph_rag|flat_fair                         10/ 11 p=1 holm=1
+  citation:sweep_s4l_related|graph_rag               3/  3 p=1 holm=1
+  legal:sweep_s4l_related|graph_rag                  4/  3 p=1 holm=1
+  legal:sweep_s5r_relabel|graph_rag                  2/  1 p=1 holm=1
+  extra: bio flat_legacy|no_retrieval (3, 10, 0.09228515625)
+  extra: bio S4L|S4 (36, 31, 0.6254068289416487)
+  extra: citation S4L|S4 (16, 5, 0.02660369873046875)
+  extra: legal S4L|S4 (5, 10, 0.3017578125)
+  extra: bio S5R|S4L (15, 21, 0.40503224614076316)
+  extra: bio S5R|S5 (63, 29, 0.0005090902243497337)
+
+== TOST S3 vs S1 (diff, 90% CI, p at 5 and 10 pp)
+  biomedical [1.111, -1.684, 3.906, 0.011] p10=0.0000
+  citation   [-1.333, -5.731, 3.064, 0.085] p10=0.0006
+  legal      [2.222, -0.663, 5.107, 0.057] p10=0.0000
+
+== Gold-in-evidence, utilisation, S5 answer-present subset, failure taxonomy
+  biomedical: present 243/270, missed 51; S5 subset n=218 S1=77.1 S5=55.5 p=9.8e-10
+    fact sheets: present 193, missed 63
+    misses by level Counter({'medium': 46, 'easy': 5})
+    yes/no answers 2; other 49, of which answer string copied from evidence 47
+      not-copied/partial: bio_0059 gonad, testis, female reproductive system | item_recall 0.75
+      not-copied/partial: bio_0178 Pharmacologic_Class Include_Composite | item_recall 0.0
+  citation: present 75/150, missed 14; S5 subset n=75 S1=81.3 S5=34.7 p=7.9e-08
+  legal: present 58/180, missed 14; S5 subset n=58 S1=75.9 S5=72.4 p=0.5
+
+== Runtime (s) from results_log.csv, biomedical
+  graph_rag 226.0 graph_think 12006.9 ratio 53.1

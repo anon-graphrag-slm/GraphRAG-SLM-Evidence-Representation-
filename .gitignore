@@ -1,0 +1,19 @@
+# Data the notebook downloads or builds (Part 1-5); never committed
+data/prebuilt_graphs/
+data/corpus/
+data/grbench_questions/
+data/neo4j_import/
+data/artifacts/chroma/
+data/artifacts/embeddings/
+data/artifacts/name_index/
+data/artifacts/dpo/
+data/artifacts/evidence/*/flat_corpus.jsonl
+*.partial.jsonl
+logs/
+
+# Local settings and environments
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

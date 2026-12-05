@@ -1,0 +1,22 @@
+{
+ "mapping": {
+  "AUTHOR": "CITED_BY",
+  "CITED_BY": "AUTHOR",
+  "PAPER": "VENUE",
+  "REFERENCE": "PAPER",
+  "VENUE": "REFERENCE"
+ },
+ "report": {
+  "seed": 0,
+  "verb_map": {
+   "AUTHOR": "CITED_BY",
+   "CITED_BY": "AUTHOR",
+   "PAPER": "VENUE",
+   "REFERENCE": "PAPER",
+   "VENUE": "REFERENCE"
+  },
+  "edges": 4980,
+  "still_true": 0,
+  "share_still_true": 0.0
+ }
+}

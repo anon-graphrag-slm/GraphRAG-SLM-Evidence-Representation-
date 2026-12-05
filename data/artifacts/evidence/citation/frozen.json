@@ -1,0 +1,55 @@
+{
+  "domain": "citation",
+  "manifest_sha256": "9fe0b05d1a87bc6b4584bb9a12aa28a79735070bc14e6adc43ad9a6bf0fbfd32",
+  "git_commit": "d7741cd079bbec9ca07028f74d76670babdcb7e6",
+  "pythonhashseed": "0",
+  "graph_settings": {
+    "seed_linking": "vector_store.seed_search (exact names, else dense top_k)",
+    "top_k_seeds": 3,
+    "max_seeds": 4,
+    "max_hops": 3,
+    "budget_nodes": 30,
+    "max_edges": 60,
+    "relevance": true,
+    "bridges": true,
+    "counts": true,
+    "summaries": true,
+    "planner": false
+  },
+  "backend": "Neo4jBackend",
+  "files": {
+    "graph_rag": {
+      "path": "citation/graph_rag.jsonl",
+      "sha256": "feb575fb7f88ce43272723d3f8ca027458c7fd5883132d3a975538852e86c418",
+      "questions": 150
+    },
+    "text_rag": {
+      "path": "citation/text_rag.jsonl",
+      "sha256": "e1ea768c02378ecd205858231618157bd5a7b232c2a184a3aa9d17e0a3ddbde1",
+      "questions": 150
+    },
+    "graph_text_passages": {
+      "path": "citation/graph_text_passages.jsonl",
+      "sha256": "dd3e12735fd7fee036e03b99b4ae8351193c70b9dbc0f13513033866c026ab78",
+      "questions": 150
+    },
+    "flat_fair": {
+      "path": "citation/flat_fair.jsonl",
+      "sha256": "88aa26cb2c4d49868bbd1d2a0fb3a16476241553ea752d559626c36378e1f07a",
+      "questions": 150
+    }
+  },
+  "flat_fair": {
+    "corpus_sha256": "4dc17911958e6ef0cebbaa62188436788b96a9bd8eaf9e45e6013dc61b998254",
+    "chunks": 4098,
+    "budget_tokens": 1341.3,
+    "dense_model": "BAAI/bge-large-en-v1.5",
+    "bm25": {
+      "k1": 0.9,
+      "b": 0.4
+    },
+    "rrf_k": 60,
+    "max_per_relation": 500,
+    "chunk_tokens": 200
+  }
+}

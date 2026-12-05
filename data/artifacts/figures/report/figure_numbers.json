@@ -1,0 +1,1512 @@
+{
+ "biomedical": {
+  "evidence_recall": {
+   "vector_rag": {
+    "easy": [
+     14,
+     100
+    ],
+    "medium": [
+     27,
+     170
+    ],
+    "overall": [
+     41,
+     270
+    ]
+   },
+   "flat_fair": {
+    "easy": [
+     99,
+     100
+    ],
+    "medium": [
+     94,
+     170
+    ],
+    "overall": [
+     193,
+     270
+    ]
+   },
+   "graph_text_passages": {
+    "easy": [
+     9,
+     100
+    ],
+    "medium": [
+     20,
+     170
+    ],
+    "overall": [
+     29,
+     270
+    ]
+   },
+   "node2vec_rag": {
+    "easy": [
+     41,
+     100
+    ],
+    "medium": [
+     12,
+     170
+    ],
+    "overall": [
+     53,
+     270
+    ]
+   },
+   "semantic_structural_rag": {
+    "easy": [
+     38,
+     100
+    ],
+    "medium": [
+     14,
+     170
+    ],
+    "overall": [
+     52,
+     270
+    ]
+   },
+   "graph_rag": {
+    "easy": [
+     100,
+     100
+    ],
+    "medium": [
+     143,
+     170
+    ],
+    "overall": [
+     243,
+     270
+    ]
+   }
+  },
+  "evidence_tokens": {
+   "vector_rag": {
+    "median": 113.0,
+    "mean": 136.7,
+    "p90": 232.29999999999998
+   },
+   "flat_fair": {
+    "median": 2410.5,
+    "mean": 2407.3,
+    "p90": 2478.1
+   },
+   "graph_text_passages": {
+    "median": 70.0,
+    "mean": 83.9,
+    "p90": 147.0
+   },
+   "node2vec_rag": {
+    "median": 1749.0,
+    "mean": 1492.8,
+    "p90": 2082.3
+   },
+   "semantic_structural_rag": {
+    "median": 1722.5,
+    "mean": 1446.1,
+    "p90": 2003.0
+   },
+   "graph_rag": {
+    "median": 2311.0,
+    "mean": 2441.0,
+    "p90": 3251.5
+   }
+  },
+  "retrieval_latency_s": {
+   "vector_rag": {
+    "median": 0.039,
+    "mean": 0.039
+   },
+   "flat_fair": {
+    "median": 0.052,
+    "mean": 0.071
+   },
+   "graph_text_passages": {
+    "median": 0.033,
+    "mean": 0.029
+   },
+   "node2vec_rag": {
+    "median": 0.035,
+    "mean": 0.061
+   },
+   "semantic_structural_rag": {
+    "median": 0.162,
+    "mean": 0.219
+   },
+   "graph_rag": {
+    "median": 0.172,
+    "mean": 0.337
+   }
+  },
+  "serialisation": {
+   "S1": {
+    "median_tokens": 2311.0,
+    "gold_in_evidence": [
+     243,
+     270
+    ]
+   },
+   "S2": {
+    "median_tokens": 2057.5,
+    "gold_in_evidence": [
+     243,
+     270
+    ]
+   },
+   "S3": {
+    "median_tokens": 1445.5,
+    "gold_in_evidence": [
+     243,
+     270
+    ]
+   },
+   "S4": {
+    "median_tokens": 862.5,
+    "gold_in_evidence": [
+     243,
+     270
+    ]
+   },
+   "S4L": {
+    "median_tokens": 2278.5,
+    "gold_in_evidence": [
+     243,
+     270
+    ]
+   },
+   "S5R": {
+    "median_tokens": 2283.5,
+    "gold_in_evidence": [
+     243,
+     270
+    ]
+   },
+   "S5": {
+    "median_tokens": 2303.0,
+    "gold_in_evidence": [
+     218,
+     270
+    ]
+   }
+  },
+  "bfs_shape": {
+   "seed_count": 1.0,
+   "node_count": 30.0,
+   "edge_count": 72.0
+  },
+  "bfs_truncated": [
+   270,
+   270
+  ],
+  "relation_mix": {
+   "ANATOMY_EXPRESSES_GENE": 5357,
+   "DISEASE_RESEMBLES_DISEASE": 2563,
+   "DISEASE_LOCALIZES_ANATOMY": 2083,
+   "DISEASE_PRESENTS_SYMPTOM": 1928,
+   "DISEASE_ASSOCIATES_GENE": 1457,
+   "ANATOMY_UPREGULATES_GENE": 1366,
+   "COMPOUND_CAUSES_SIDE_EFFECT": 1310,
+   "ANATOMY_DOWNREGULATES_GENE": 1235,
+   "COMPOUND_RESEMBLES_COMPOUND": 975,
+   "COMPOUND_TREATS_DISEASE": 765,
+   "Other": 4625
+  },
+  "corruption": {
+   "changed": 15393,
+   "edges": 15410,
+   "from_pool": 10192,
+   "graph_rag_sha256": "a734fb79e88a74571a5ea71ae1d817b03be7f7073790f4e778fc74b4f4050968",
+   "seed": 0,
+   "share_changed": 0.9989,
+   "share_still_true": 0.0011,
+   "shuffled": 5201,
+   "still_true": 17,
+   "uncorruptible": 17
+  },
+  "B1_rq1_retrieval": {
+   "no_retrieval": [
+    15.0,
+    270
+   ],
+   "flat_legacy": [
+    8.0,
+    270
+   ],
+   "flat_fair": [
+    135.0,
+    270
+   ],
+   "graph_rag": [
+    194.0,
+    270
+   ],
+   "graph_text": [
+    177.0,
+    270
+   ]
+  },
+  "B4_structural": {
+   "graph_rag": [
+    194.0,
+    270
+   ],
+   "node2vec_rag": [
+    51.0,
+    270
+   ],
+   "sem_struct_rag": [
+    50.0,
+    270
+   ]
+  },
+  "B5_reasoning": {
+   "graph_rag": [
+    194.0,
+    270
+   ],
+   "graph_cot": [
+    202.0,
+    270
+   ],
+   "graph_cot_sc": [
+    205.0,
+    270
+   ],
+   "graph_ircot": [
+    203.0,
+    270
+   ],
+   "graph_think": [
+    217.0,
+    270
+   ]
+  },
+  "B2_by_difficulty": {
+   "no_retrieval": {
+    "easy": 0.02,
+    "medium": 0.0765
+   },
+   "flat_legacy": {
+    "easy": 0.01,
+    "medium": 0.0412
+   },
+   "flat_fair": {
+    "easy": 0.88,
+    "medium": 0.2765
+   },
+   "graph_rag": {
+    "easy": 0.95,
+    "medium": 0.5824
+   },
+   "graph_text": {
+    "easy": 0.93,
+    "medium": 0.4941
+   },
+   "node2vec_rag": {
+    "easy": 0.41,
+    "medium": 0.0588
+   },
+   "sem_struct_rag": {
+    "easy": 0.38,
+    "medium": 0.0706
+   }
+  },
+  "B3_serialisation": {
+   "S1": 0.7185,
+   "S2": 0.7074,
+   "S3": 0.7296,
+   "S4": 0.5815,
+   "S4L": 0.6,
+   "S5R": 0.5778,
+   "S5": 0.4519
+  },
+  "B3_mcnemar_vs_S1": {
+   "S2": {
+    "S1_only": 7,
+    "other_only": 4,
+    "p": 0.548828125
+   },
+   "S3": {
+    "S1_only": 9,
+    "other_only": 12,
+    "p": 0.6636238098144531
+   },
+   "S4": {
+    "S1_only": 48,
+    "other_only": 11,
+    "p": 1.2416282261784595e-06
+   },
+   "S4L": {
+    "S1_only": 42,
+    "other_only": 10,
+    "p": 9.063271916964766e-06
+   },
+   "S5R": {
+    "S1_only": 43,
+    "other_only": 5,
+    "p": 1.3680484300948592e-08
+   },
+   "S5": {
+    "S1_only": 80,
+    "other_only": 8,
+    "p": 4.601761192576427e-16
+   }
+  },
+  "B6_utilisation": {
+   "graph_rag": {
+    "in/bad": 51,
+    "in/ok": 192,
+    "out/bad": 25,
+    "out/ok": 2
+   },
+   "flat_legacy": {
+    "out/bad": 224,
+    "in/bad": 38,
+    "in/ok": 3,
+    "out/ok": 5
+   },
+   "flat_fair": {
+    "in/bad": 63,
+    "in/ok": 130,
+    "out/bad": 72,
+    "out/ok": 5
+   },
+   "node2vec_rag": {
+    "out/bad": 213,
+    "in/ok": 47,
+    "out/ok": 4,
+    "in/bad": 6
+   },
+   "sem_struct_rag": {
+    "out/bad": 213,
+    "in/ok": 45,
+    "in/bad": 7,
+    "out/ok": 5
+   }
+  },
+  "B7_accuracy_latency": {
+   "flat_legacy": [
+    6.51,
+    0.0296
+   ],
+   "graph_rag": [
+    25.36,
+    0.7185
+   ],
+   "graph_cot": [
+    42.13,
+    0.7481
+   ],
+   "graph_cot_sc": [
+    155.3,
+    0.7593
+   ],
+   "graph_ircot": [
+    49.99,
+    0.7519
+   ],
+   "sweep_s3_sentences": [
+    15.21,
+    0.7296
+   ],
+   "sweep_s4_entities": [
+    11.8,
+    0.5815
+   ],
+   "node2vec_rag": [
+    15.76,
+    0.1889
+   ],
+   "graph_think": [
+    1297.05,
+    0.8037
+   ],
+   "no_retrieval": [
+    0.34,
+    0.0556
+   ],
+   "flat_fair": [
+    1.17,
+    0.5
+   ],
+   "graph_text": [
+    0.74,
+    0.6556
+   ],
+   "sweep_s2_triples": [
+    0.67,
+    0.7074
+   ],
+   "sweep_s5_corrupted": [
+    1.08,
+    0.4519
+   ],
+   "sem_struct_rag": [
+    0.57,
+    0.1852
+   ],
+   "sweep_s4l_related": [
+    0.68,
+    0.6
+   ],
+   "sweep_s5r_relabel": [
+    0.8,
+    0.5778
+   ]
+  },
+  "B8_accuracy_tokens": {
+   "flat_legacy": [
+    136.68,
+    0.0296
+   ],
+   "graph_rag": [
+    2441.02,
+    0.7185
+   ],
+   "graph_cot": [
+    2441.02,
+    0.7481
+   ],
+   "graph_cot_sc": [
+    2441.02,
+    0.7593
+   ],
+   "graph_ircot": [
+    2441.02,
+    0.7519
+   ],
+   "sweep_s3_sentences": [
+    1601.96,
+    0.7296
+   ],
+   "sweep_s4_entities": [
+    1071.77,
+    0.5815
+   ],
+   "node2vec_rag": [
+    1492.79,
+    0.1889
+   ],
+   "graph_think": [
+    2441.02,
+    0.8037
+   ],
+   "no_retrieval": [
+    0,
+    0.0556
+   ],
+   "flat_fair": [
+    2407.27,
+    0.5
+   ],
+   "graph_text": [
+    2533.89,
+    0.6556
+   ],
+   "sweep_s2_triples": [
+    2194.69,
+    0.7074
+   ],
+   "sweep_s5_corrupted": [
+    2450.8,
+    0.4519
+   ],
+   "sem_struct_rag": [
+    1446.13,
+    0.1852
+   ],
+   "sweep_s4l_related": [
+    2418.2,
+    0.6
+   ],
+   "sweep_s5r_relabel": [
+    2442.42,
+    0.5778
+   ]
+  },
+  "B9_discordance": {
+   "no_retrieval": {
+    "graph_only": 187,
+    "other_only": 8,
+    "p": 1.864392420400858e-45
+   },
+   "flat_legacy": {
+    "graph_only": 190,
+    "other_only": 4,
+    "p": 4.654093438586009e-51
+   },
+   "flat_fair": {
+    "graph_only": 72,
+    "other_only": 13,
+    "p": 4.628573788074828e-11
+   },
+   "graph_text": {
+    "graph_only": 27,
+    "other_only": 10,
+    "p": 0.007632078602910042
+   },
+   "node2vec_rag": {
+    "graph_only": 148,
+    "other_only": 5,
+    "p": 1.1851321278320514e-37
+   },
+   "sem_struct_rag": {
+    "graph_only": 150,
+    "other_only": 6,
+    "p": 4.139901611557411e-37
+   },
+   "graph_cot": {
+    "graph_only": 11,
+    "other_only": 19,
+    "p": 0.20048842206597328
+   },
+   "graph_cot_sc": {
+    "graph_only": 10,
+    "other_only": 21,
+    "p": 0.07075554598122835
+   },
+   "graph_ircot": {
+    "graph_only": 9,
+    "other_only": 18,
+    "p": 0.12207812070846558
+   },
+   "graph_think": {
+    "graph_only": 7,
+    "other_only": 30,
+    "p": 0.00019107642583549023
+   }
+  }
+ },
+ "citation": {
+  "evidence_recall": {
+   "flat_fair": {
+    "easy": [
+     43,
+     70
+    ],
+    "medium": [
+     37,
+     80
+    ],
+    "overall": [
+     80,
+     150
+    ]
+   },
+   "graph_text_passages": {
+    "easy": [
+     22,
+     70
+    ],
+    "medium": [
+     28,
+     80
+    ],
+    "overall": [
+     50,
+     150
+    ]
+   },
+   "graph_rag": {
+    "easy": [
+     40,
+     70
+    ],
+    "medium": [
+     35,
+     80
+    ],
+    "overall": [
+     75,
+     150
+    ]
+   }
+  },
+  "evidence_tokens": {
+   "flat_fair": {
+    "median": 1549.0,
+    "mean": 1549.5,
+    "p90": 1580.1
+   },
+   "graph_text_passages": {
+    "median": 140.0,
+    "mean": 144.0,
+    "p90": 185.1
+   },
+   "graph_rag": {
+    "median": 1348.5,
+    "mean": 1341.3,
+    "p90": 1799.8
+   }
+  },
+  "retrieval_latency_s": {
+   "flat_fair": {
+    "median": 0.016,
+    "mean": 0.016
+   },
+   "graph_text_passages": {
+    "median": 2.961,
+    "mean": 2.761
+   },
+   "graph_rag": {
+    "median": 0.615,
+    "mean": 0.795
+   }
+  },
+  "serialisation": {
+   "S1": {
+    "median_tokens": 1348.5,
+    "gold_in_evidence": [
+     75,
+     150
+    ]
+   },
+   "S2": {
+    "median_tokens": 1223.5,
+    "gold_in_evidence": [
+     75,
+     150
+    ]
+   },
+   "S3": {
+    "median_tokens": 1142.5,
+    "gold_in_evidence": [
+     75,
+     150
+    ]
+   },
+   "S4": {
+    "median_tokens": 617.0,
+    "gold_in_evidence": [
+     75,
+     150
+    ]
+   },
+   "S4L": {
+    "median_tokens": 1352.0,
+    "gold_in_evidence": [
+     75,
+     150
+    ]
+   },
+   "S5R": {
+    "median_tokens": 1363.0,
+    "gold_in_evidence": [
+     75,
+     150
+    ]
+   },
+   "S5": {
+    "median_tokens": 1346.0,
+    "gold_in_evidence": [
+     78,
+     150
+    ]
+   }
+  },
+  "bfs_shape": {
+   "seed_count": 4.0,
+   "node_count": 30.0,
+   "edge_count": 32.0
+  },
+  "bfs_truncated": [
+   142,
+   150
+  ],
+  "relation_mix": {
+   "PAPER": 1712,
+   "AUTHOR": 1588,
+   "REFERENCE": 675,
+   "CITED_BY": 540,
+   "VENUE": 465
+  },
+  "corruption": {
+   "changed": 4980,
+   "edges": 4980,
+   "from_pool": 965,
+   "graph_rag_sha256": "feb575fb7f88ce43272723d3f8ca027458c7fd5883132d3a975538852e86c418",
+   "seed": 0,
+   "share_changed": 1.0,
+   "share_still_true": 0.0,
+   "shuffled": 4015,
+   "still_true": 0,
+   "uncorruptible": 0
+  },
+  "B1_rq1_retrieval": {
+   "no_retrieval": [
+    12.0,
+    150
+   ],
+   "flat_legacy": [
+    17.0,
+    150
+   ],
+   "flat_fair": [
+    23.0,
+    150
+   ],
+   "graph_rag": [
+    75.0,
+    150
+   ],
+   "graph_text": [
+    72.0,
+    150
+   ]
+  },
+  "B5_reasoning": {
+   "graph_rag": [
+    75.0,
+    150
+   ],
+   "graph_cot": [
+    69.0,
+    150
+   ],
+   "graph_cot_sc": [
+    75.0,
+    150
+   ],
+   "graph_ircot": [
+    77.0,
+    150
+   ],
+   "graph_think": [
+    75.0,
+    150
+   ]
+  },
+  "B2_by_difficulty": {
+   "no_retrieval": {
+    "easy": 0.0429,
+    "medium": 0.1125
+   },
+   "flat_legacy": {
+    "easy": 0.1286,
+    "medium": 0.1
+   },
+   "flat_fair": {
+    "easy": 0.1571,
+    "medium": 0.15
+   },
+   "graph_rag": {
+    "easy": 0.5714,
+    "medium": 0.4375
+   },
+   "graph_text": {
+    "easy": 0.6,
+    "medium": 0.375
+   }
+  },
+  "B3_serialisation": {
+   "S1": 0.5,
+   "S2": 0.5067,
+   "S3": 0.4867,
+   "S4": 0.4267,
+   "S4L": 0.5,
+   "S5R": 0.48,
+   "S5": 0.26
+  },
+  "B3_mcnemar_vs_S1": {
+   "S2": {
+    "S1_only": 5,
+    "other_only": 6,
+    "p": 1.0
+   },
+   "S3": {
+    "S1_only": 9,
+    "other_only": 7,
+    "p": 0.803619384765625
+   },
+   "S4": {
+    "S1_only": 17,
+    "other_only": 6,
+    "p": 0.03468966484069824
+   },
+   "S4L": {
+    "S1_only": 3,
+    "other_only": 3,
+    "p": 1.0
+   },
+   "S5R": {
+    "S1_only": 7,
+    "other_only": 4,
+    "p": 0.548828125
+   },
+   "S5": {
+    "S1_only": 44,
+    "other_only": 8,
+    "p": 4.0393217393130953e-07
+   }
+  },
+  "B6_utilisation": {
+   "graph_rag": {
+    "in/ok": 61,
+    "out/bad": 61,
+    "in/bad": 14,
+    "out/ok": 14
+   },
+   "flat_fair": {
+    "out/bad": 69,
+    "in/ok": 22,
+    "in/bad": 58,
+    "out/ok": 1
+   }
+  },
+  "B7_accuracy_latency": {
+   "no_retrieval": [
+    3.58,
+    0.08
+   ],
+   "flat_legacy": [
+    4.46,
+    0.1133
+   ],
+   "graph_rag": [
+    12.76,
+    0.5
+   ],
+   "graph_text": [
+    16.37,
+    0.48
+   ],
+   "graph_cot": [
+    32.8,
+    0.46
+   ],
+   "graph_cot_sc": [
+    171.23,
+    0.5
+   ],
+   "graph_ircot": [
+    89.37,
+    0.5133
+   ],
+   "flat_fair": [
+    24.74,
+    0.1533
+   ],
+   "sweep_s2_triples": [
+    19.78,
+    0.5067
+   ],
+   "sweep_s3_sentences": [
+    18.18,
+    0.4867
+   ],
+   "sweep_s4_entities": [
+    14.83,
+    0.4267
+   ],
+   "sweep_s5_corrupted": [
+    21.88,
+    0.26
+   ],
+   "graph_think": [
+    1094.22,
+    0.5
+   ],
+   "sweep_s4l_related": [
+    0.51,
+    0.5
+   ],
+   "sweep_s5r_relabel": [
+    0.5,
+    0.48
+   ]
+  },
+  "B8_accuracy_tokens": {
+   "no_retrieval": [
+    0,
+    0.08
+   ],
+   "flat_legacy": [
+    224,
+    0.1133
+   ],
+   "graph_rag": [
+    1341.27,
+    0.5
+   ],
+   "graph_text": [
+    1493.43,
+    0.48
+   ],
+   "graph_cot": [
+    1341.27,
+    0.46
+   ],
+   "graph_cot_sc": [
+    1341.27,
+    0.5
+   ],
+   "graph_ircot": [
+    1488.4,
+    0.5133
+   ],
+   "flat_fair": [
+    1549.5,
+    0.1533
+   ],
+   "sweep_s2_triples": [
+    1211.34,
+    0.5067
+   ],
+   "sweep_s3_sentences": [
+    1125.62,
+    0.4867
+   ],
+   "sweep_s4_entities": [
+    599.12,
+    0.4267
+   ],
+   "sweep_s5_corrupted": [
+    1344.44,
+    0.26
+   ],
+   "graph_think": [
+    1341.27,
+    0.5
+   ],
+   "sweep_s4l_related": [
+    1342.17,
+    0.5
+   ],
+   "sweep_s5r_relabel": [
+    1349.66,
+    0.48
+   ]
+  },
+  "B9_discordance": {
+   "no_retrieval": {
+    "graph_only": 67,
+    "other_only": 4,
+    "p": 8.735848890518809e-16
+   },
+   "flat_legacy": {
+    "graph_only": 64,
+    "other_only": 6,
+    "p": 2.44272646814786e-13
+   },
+   "flat_fair": {
+    "graph_only": 57,
+    "other_only": 5,
+    "p": 3.0655256978706635e-12
+   },
+   "graph_text": {
+    "graph_only": 12,
+    "other_only": 9,
+    "p": 0.6636238098144531
+   },
+   "graph_cot": {
+    "graph_only": 17,
+    "other_only": 11,
+    "p": 0.34492845088243484
+   },
+   "graph_cot_sc": {
+    "graph_only": 11,
+    "other_only": 11,
+    "p": 1.0
+   },
+   "graph_ircot": {
+    "graph_only": 11,
+    "other_only": 13,
+    "p": 0.8388197422027588
+   },
+   "graph_think": {
+    "graph_only": 12,
+    "other_only": 12,
+    "p": 1.0
+   }
+  }
+ },
+ "legal": {
+  "evidence_recall": {
+   "flat_fair": {
+    "easy": [
+     50,
+     70
+    ],
+    "medium": [
+     54,
+     90
+    ],
+    "hard": [
+     5,
+     20
+    ],
+    "overall": [
+     109,
+     180
+    ]
+   },
+   "graph_text_passages": {
+    "easy": [
+     52,
+     70
+    ],
+    "medium": [
+     41,
+     90
+    ],
+    "hard": [
+     3,
+     20
+    ],
+    "overall": [
+     96,
+     180
+    ]
+   },
+   "graph_rag": {
+    "easy": [
+     34,
+     70
+    ],
+    "medium": [
+     17,
+     90
+    ],
+    "hard": [
+     7,
+     20
+    ],
+    "overall": [
+     58,
+     180
+    ]
+   }
+  },
+  "evidence_tokens": {
+   "flat_fair": {
+    "median": 1336.5,
+    "mean": 1337.4,
+    "p90": 1425.1
+   },
+   "graph_text_passages": {
+    "median": 199.0,
+    "mean": 197.5,
+    "p90": 277.1
+   },
+   "graph_rag": {
+    "median": 1292.0,
+    "mean": 1229.1,
+    "p90": 1992.1999999999998
+   }
+  },
+  "retrieval_latency_s": {
+   "flat_fair": {
+    "median": 0.018,
+    "mean": 0.019
+   },
+   "graph_text_passages": {
+    "median": 3.431,
+    "mean": 3.739
+   },
+   "graph_rag": {
+    "median": 0.454,
+    "mean": 0.587
+   }
+  },
+  "serialisation": {
+   "S1": {
+    "median_tokens": 1292.0,
+    "gold_in_evidence": [
+     58,
+     180
+    ]
+   },
+   "S2": {
+    "median_tokens": 1175.5,
+    "gold_in_evidence": [
+     58,
+     180
+    ]
+   },
+   "S3": {
+    "median_tokens": 1076.5,
+    "gold_in_evidence": [
+     58,
+     180
+    ]
+   },
+   "S4": {
+    "median_tokens": 805.5,
+    "gold_in_evidence": [
+     58,
+     180
+    ]
+   },
+   "S4L": {
+    "median_tokens": 1274.0,
+    "gold_in_evidence": [
+     58,
+     180
+    ]
+   },
+   "S5R": {
+    "median_tokens": 1285.5,
+    "gold_in_evidence": [
+     58,
+     180
+    ]
+   },
+   "S5": {
+    "median_tokens": 1292.5,
+    "gold_in_evidence": [
+     60,
+     180
+    ]
+   }
+  },
+  "bfs_shape": {
+   "seed_count": 4.0,
+   "node_count": 26.0,
+   "edge_count": 24.0
+  },
+  "bfs_truncated": [
+   75,
+   180
+  ],
+  "relation_mix": {
+   "DOCKET": 1796,
+   "OPINION": 887,
+   "OPINION_CLUSTER": 531,
+   "COURT": 416,
+   "CITED_BY": 240,
+   "REFERENCE": 196
+  },
+  "corruption": {
+   "changed": 4066,
+   "edges": 4066,
+   "from_pool": 1087,
+   "graph_rag_sha256": "0b643b829e06fb5fd0f77b9ce096b4c87dd8975e05eff82676970963d00be7bb",
+   "seed": 0,
+   "share_changed": 1.0,
+   "share_still_true": 0.0,
+   "shuffled": 2979,
+   "still_true": 0,
+   "uncorruptible": 0
+  },
+  "B1_rq1_retrieval": {
+   "no_retrieval": [
+    18.0,
+    180
+   ],
+   "flat_legacy": [
+    54.0,
+    180
+   ],
+   "flat_fair": [
+    57.0,
+    180
+   ],
+   "graph_rag": [
+    56.0,
+    180
+   ],
+   "graph_text": [
+    68.0,
+    180
+   ]
+  },
+  "B5_reasoning": {
+   "graph_rag": [
+    56.0,
+    180
+   ],
+   "graph_cot": [
+    60.0,
+    180
+   ],
+   "graph_cot_sc": [
+    61.0,
+    180
+   ],
+   "graph_ircot": [
+    62.0,
+    180
+   ],
+   "graph_think": [
+    67.0,
+    180
+   ]
+  },
+  "B2_by_difficulty": {
+   "no_retrieval": {
+    "easy": 0.0,
+    "medium": 0.1778,
+    "hard": 0.1
+   },
+   "flat_legacy": {
+    "easy": 0.5143,
+    "medium": 0.1,
+    "hard": 0.45
+   },
+   "flat_fair": {
+    "easy": 0.4286,
+    "medium": 0.2,
+    "hard": 0.45
+   },
+   "graph_rag": {
+    "easy": 0.4857,
+    "medium": 0.1889,
+    "hard": 0.25
+   },
+   "graph_text": {
+    "easy": 0.5714,
+    "medium": 0.2556,
+    "hard": 0.25
+   }
+  },
+  "B3_serialisation": {
+   "S1": 0.3111,
+   "S2": 0.3278,
+   "S3": 0.3333,
+   "S4": 0.3444,
+   "S4L": 0.3167,
+   "S5R": 0.3167,
+   "S5": 0.3056
+  },
+  "B3_mcnemar_vs_S1": {
+   "S2": {
+    "S1_only": 1,
+    "other_only": 4,
+    "p": 0.375
+   },
+   "S3": {
+    "S1_only": 3,
+    "other_only": 7,
+    "p": 0.34375
+   },
+   "S4": {
+    "S1_only": 2,
+    "other_only": 8,
+    "p": 0.109375
+   },
+   "S4L": {
+    "S1_only": 3,
+    "other_only": 4,
+    "p": 1.0
+   },
+   "S5R": {
+    "S1_only": 1,
+    "other_only": 2,
+    "p": 1.0
+   },
+   "S5": {
+    "S1_only": 6,
+    "other_only": 5,
+    "p": 1.0
+   }
+  },
+  "B6_utilisation": {
+   "graph_rag": {
+    "in/ok": 44,
+    "out/bad": 110,
+    "out/ok": 12,
+    "in/bad": 14
+   },
+   "flat_fair": {
+    "in/ok": 50,
+    "out/bad": 64,
+    "out/ok": 7,
+    "in/bad": 59
+   }
+  },
+  "B7_accuracy_latency": {
+   "no_retrieval": [
+    3.38,
+    0.1
+   ],
+   "flat_legacy": [
+    5.28,
+    0.3
+   ],
+   "graph_rag": [
+    17.5,
+    0.3111
+   ],
+   "graph_text": [
+    16.98,
+    0.3778
+   ],
+   "graph_cot": [
+    51.44,
+    0.3333
+   ],
+   "graph_cot_sc": [
+    213.2,
+    0.3389
+   ],
+   "graph_ircot": [
+    128.9,
+    0.3444
+   ],
+   "flat_fair": [
+    17.25,
+    0.3167
+   ],
+   "sweep_s2_triples": [
+    18.02,
+    0.3278
+   ],
+   "sweep_s3_sentences": [
+    22.6,
+    0.3333
+   ],
+   "sweep_s4_entities": [
+    13.04,
+    0.3444
+   ],
+   "sweep_s5_corrupted": [
+    24.21,
+    0.3056
+   ],
+   "graph_think": [
+    439.72,
+    0.3722
+   ],
+   "sweep_s4l_related": [
+    0.54,
+    0.3167
+   ],
+   "sweep_s5r_relabel": [
+    0.51,
+    0.3167
+   ]
+  },
+  "B8_accuracy_tokens": {
+   "no_retrieval": [
+    0,
+    0.1
+   ],
+   "flat_legacy": [
+    322.23,
+    0.3
+   ],
+   "graph_rag": [
+    1229.12,
+    0.3111
+   ],
+   "graph_text": [
+    1435.43,
+    0.3778
+   ],
+   "graph_cot": [
+    1229.12,
+    0.3333
+   ],
+   "graph_cot_sc": [
+    1229.12,
+    0.3389
+   ],
+   "graph_ircot": [
+    1695.37,
+    0.3444
+   ],
+   "flat_fair": [
+    1337.38,
+    0.3167
+   ],
+   "sweep_s2_triples": [
+    1127.66,
+    0.3278
+   ],
+   "sweep_s3_sentences": [
+    1042.53,
+    0.3333
+   ],
+   "sweep_s4_entities": [
+    733.68,
+    0.3444
+   ],
+   "sweep_s5_corrupted": [
+    1233.23,
+    0.3056
+   ],
+   "graph_think": [
+    1229.12,
+    0.3722
+   ],
+   "sweep_s4l_related": [
+    1215.74,
+    0.3167
+   ],
+   "sweep_s5r_relabel": [
+    1231.45,
+    0.3167
+   ]
+  },
+  "B9_discordance": {
+   "no_retrieval": {
+    "graph_only": 49,
+    "other_only": 11,
+    "p": 7.561280982396751e-07
+   },
+   "flat_legacy": {
+    "graph_only": 16,
+    "other_only": 14,
+    "p": 0.855535551905632
+   },
+   "flat_fair": {
+    "graph_only": 10,
+    "other_only": 11,
+    "p": 1.0
+   },
+   "graph_text": {
+    "graph_only": 4,
+    "other_only": 16,
+    "p": 0.01181793212890625
+   },
+   "graph_cot": {
+    "graph_only": 6,
+    "other_only": 10,
+    "p": 0.454498291015625
+   },
+   "graph_cot_sc": {
+    "graph_only": 5,
+    "other_only": 10,
+    "p": 0.3017578125
+   },
+   "graph_ircot": {
+    "graph_only": 5,
+    "other_only": 11,
+    "p": 0.210113525390625
+   },
+   "graph_think": {
+    "graph_only": 5,
+    "other_only": 16,
+    "p": 0.02660369873046875
+   }
+  }
+ },
+ "dataset": {
+  "biomedical/easy": 100,
+  "biomedical/medium": 170,
+  "biomedical/hard": 0,
+  "citation/easy": 70,
+  "citation/medium": 80,
+  "citation/hard": 0,
+  "legal/easy": 70,
+  "legal/medium": 90,
+  "legal/hard": 20
+ },
+ "dataset_split": {
+  "biomedical/train": 162,
+  "biomedical/test": 54,
+  "biomedical/dev": 54,
+  "legal/dev": 36,
+  "legal/test": 36,
+  "legal/train": 108,
+  "citation/dev": 30,
+  "citation/train": 90,
+  "citation/test": 30
+ }
+}

@@ -1,0 +1,50 @@
+# Core data / notebook
+datasets
+matplotlib
+pandas
+numpy
+seaborn
+scikit-learn
+jupyter
+notebook
+ipython
+jedi
+gdown
+requests
+tqdm
+# ipywidgets draws tqdm's progress bars as real bars inside Jupyter
+ipywidgets
+
+# Tests (`pytest` from the repo root)
+pytest
+
+# Graph + streaming JSON
+neo4j
+networkx
+ijson
+
+# SLM
+ollama
+
+# Retrieval pipelines
+# chromadb       - persistent dense vector index (VectorRAG + GraphRAG seeds)
+# sentence-transformers - the embedding model behind that index
+# gensim         - skip-gram training for node2vec structural embeddings
+chromadb
+sentence-transformers
+gensim
+
+# torch is required by sentence-transformers. A plain install picks the
+# default wheel for your platform; with an NVIDIA GPU, install the matching
+# CUDA build from https://pytorch.org first and the embedder will use it
+# (~8,000 docs/sec versus a few hundred on CPU). CPU-only works, just slower.
+torch
+torchvision
+torchaudio
+transformers
+
+# DPO fine-tuning (src/grag/dpo.py)
+# peft       - LoRA adapters on the Hugging Face copy of the SLM
+# accelerate - required by peft
+peft
+accelerate
